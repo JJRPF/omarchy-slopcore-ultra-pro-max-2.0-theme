@@ -1,0 +1,35 @@
+# ✨ All of the synergy. Now with 60% less synergy. ✨
+mode = "dark"
+
+accent = "#ff4ecd"
+selection = "#5b21b6"
+muted = "#8f74cc"
+
+hyprland_active_border = "rgba(6366f1ff) rgba(a855f7ff) rgba(ff4ecdff) rgba(22d3eeff) 45deg"
+hyprland_inactive_border = "rgba(a855f766) rgba(ff4ecd66) 45deg"
+
+background = "#14062e"
+dark_background = "#0e0322"
+darker_background = "#080115"
+lighter_background = "#2a0f57"
+
+foreground = "#f3e8ff"
+dark_foreground = "#b794f6"
+light_foreground = "#fae8ff"
+bright_foreground = "#ffffff"
+
+red = "#ff4d8d"
+yellow = "#ffd84d"
+orange = "#ff9a5c"
+green = "#3dffb5"
+cyan = "#22d3ee"
+blue = "#818cf8"
+magenta = "#d946ef"
+brown = "#b0709a"
+
+bright_red = "#ff7ab0"
+bright_yellow = "#ffe98a"
+bright_green = "#8affd6"
+bright_cyan = "#7df3ff"
+bright_blue = "#a5b4fc"
+bright_magenta = "#f29bff"

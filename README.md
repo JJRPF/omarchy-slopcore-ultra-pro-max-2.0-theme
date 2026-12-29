@@ -35,6 +35,23 @@ omarchy theme set "Slopcore Ultra Pro Max 2.0"
 
 Windows that were already open won't spin until you reopen them. Growth takes time.
 
+## 🥗 Slopcore Lite
+
+Leverage *less*. For professionals who need to see their windows: 3-pixel borders, normal gaps, 12-pixel corners, solid windows, and a border that sweeps once instead of forever. Same purple. No video wallpaper, so your battery can circle back later.
+
+![Slopcore Lite](lite/preview.png)
+
+It lives in [`lite/`](lite) and borrows the still wallpapers from the full version. Read [`lite/hyprland.lua`](lite/hyprland.lua) first, as above, then:
+
+```bash
+git clone https://github.com/JJRPF/omarchy-slopcore-ultra-pro-max-2.0-theme /tmp/slopcore-lite
+mkdir -p ~/.config/omarchy/themes/slopcore-ultra-pro-max-2.0-lite/backgrounds
+cp /tmp/slopcore-lite/lite/* ~/.config/omarchy/themes/slopcore-ultra-pro-max-2.0-lite/
+cp /tmp/slopcore-lite/backgrounds/*.jpg ~/.config/omarchy/themes/slopcore-ultra-pro-max-2.0-lite/backgrounds/
+omarchy hyprland corners theme
+omarchy theme set "Slopcore Ultra Pro Max 2.0 Lite"
+```
+
 ## 💬 What Visionaries Are Saying
 
 > "Great insights!" — 9,102 comments
